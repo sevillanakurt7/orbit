@@ -1,0 +1,14 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment / secrets (do not commit)
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
